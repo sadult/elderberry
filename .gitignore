@@ -1,0 +1,33 @@
+# ── Elderberry secrets: NEVER commit ──
+elderberry_config.json
+*.key
+.env
+.env.*
+
+# ── Exported chats ──
+elderberry_chat_*.md
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# ── PyInstaller build output ──
+build/
+dist/
+*.spec
+*.manifest
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

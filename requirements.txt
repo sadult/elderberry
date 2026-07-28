@@ -1,0 +1,3 @@
+textual>=0.58
+rich>=13.0
+pyinstaller>=6.0
